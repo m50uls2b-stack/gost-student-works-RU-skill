@@ -4,7 +4,8 @@
 
 Установка
 Понадобится Python 3.9 или новее. Для генерации необходим python-docx:
+```python
 pip install -r requirements.txt
-
+```
 Лицензия
 MIT. Анти-AI модуль основан на humanizer-ru (MIT).
