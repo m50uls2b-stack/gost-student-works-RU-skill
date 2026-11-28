@@ -11,4 +11,4 @@ pip install -r requirements.txt
 ```
 
 #### Лицензия
-MIT. Анти-AI модуль основан на humanizer-ru (MIT).
+MIT. Анти-ИИ модуль основан на humanizer-ru (MIT).
